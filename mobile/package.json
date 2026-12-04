@@ -1,0 +1,1 @@
+{"name":"gezi-atlasi-mobile","private":true,"version":"1.0.0","scripts":{"prepare-web":"node prepare-web.mjs"},"dependencies":{"@capacitor/android":"^7.6.11","@capacitor/cli":"^7.6.11","@capacitor/core":"^7.6.11","@capacitor/splash-screen":"^7.0.5","@capacitor/status-bar":"^7.0.6","d3":"^7.9.0","leaflet":"^1.9.4","leaflet.markercluster":"^1.5.3"}}

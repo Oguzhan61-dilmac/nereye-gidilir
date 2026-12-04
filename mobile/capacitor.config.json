@@ -1,0 +1,10 @@
+{
+  "appId": "tr.com.geziatlasi.app",
+  "appName": "Gezi Atlası",
+  "webDir": "www",
+  "android": { "backgroundColor": "#ecdcbb", "allowMixedContent": false },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 1200, "backgroundColor": "#ecdcbb", "showSpinner": false },
+    "StatusBar": { "backgroundColor": "#5c4033", "style": "DARK", "overlaysWebView": false }
+  }
+}
